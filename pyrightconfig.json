@@ -1,0 +1,4 @@
+{
+    "djangoSettingsModule": "storefront.settings",
+    "plugins": ["mypy_django_plugin.main"]
+}
