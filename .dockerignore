@@ -1,0 +1,14 @@
+myenv
+.env
+*.pyc
+__pycache__
+.git
+.gitignore
+.vscode
+.pytest_cache
+*.sqlite3
+debug.log
+static
+media
+*.md
+.DS_Store
